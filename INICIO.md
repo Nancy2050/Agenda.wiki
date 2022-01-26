@@ -11,9 +11,11 @@ CADA UNO SEPARADOS POR GENERO, CON IMAGEN, SINOPSIS Y ENLACE LEGAL DE DESCARGA O
 
 ***
 > 2. CONOCIMIENTOS A FORTALECER:
-* SE USARA UNA BASE DE DATOS SIMPLES CON LAS TABLAS:
-user (telefono, contraseña, nombre)
-libro (titulo, genero, autor, sinopsis, calificacion, portada, )-->BUSCAR ATRIBUTOS
+* SE USARA UNA BASE DE DATOS SIMPLES CON LAS TABLAS:  
+
+-user (telefono, contraseña, nombre)  
+
+-libro (titulo, genero, autor, sinopsis, calificacion, portada, )-->BUSCAR ATRIBUTOS
 
 * USO DE JAVASCRIPT Y CSS PARA CREACION DE FICHAS DINAMICAS, A MODO DE MEMORAMA.
 * USO DE JS Y PHP PARA LOGIN VALIDACION
